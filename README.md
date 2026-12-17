@@ -1,10 +1,10 @@
-# GPU Bible Labs
+# Modern GPU Programming Labs
 
 Run the examples from [Modern GPU Programming](https://ita9naiwa.github.io/gpu-bible/) a chapter at a time. The first experiment in each chapter needs only Python 3.9 or later. It runs on a CPU with no downloads after checkout.
 
 ```bash
-git clone https://github.com/ita9naiwa/gpu-bible-labs.git
-cd gpu-bible-labs
+git clone https://github.com/ita9naiwa/gpu-bible-labs.git modern-gpu-programming-labs
+cd modern-gpu-programming-labs
 python3 ch02/lab.py
 python3 ch02/lab.py --stride 1
 ```
