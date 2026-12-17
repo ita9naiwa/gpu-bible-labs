@@ -1,0 +1,3 @@
+# Optional. Each chNN/lab.py works with the Python standard library.
+numpy>=2,<3
+pytest>=8,<10
